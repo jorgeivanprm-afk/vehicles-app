@@ -2,7 +2,7 @@
 
 Aplicación web hecha con **Streamlit** y **Plotly** para explorar de forma interactiva un conjunto de datos de anuncios de coches usados en Estados Unidos (`vehicles_us.csv`, 51 525 anuncios).
 
-🔗 **Aplicación desplegada en Render:** https://REEMPLAZA-CON-TU-APP.onrender.com
+🔗 **Aplicación desplegada en Render:** https://vehicles-app-xzay.onrender.com
 
 > Nota: la app está en el plan gratuito de Render, así que puede tardar unos segundos en "despertar" la primera vez que se abre.
 
